@@ -1,0 +1,54 @@
+# ========================
+# Room Rental - .gitignore
+# ========================
+
+# ---- Uploaded Files (user data - never commit) ----
+uploads/rooms/*
+uploads/tenants/*
+uploads/qrcodes/*
+
+# Keep folder structure but ignore actual files
+!uploads/rooms/.gitkeep
+!uploads/tenants/.gitkeep
+!uploads/qrcodes/.gitkeep
+
+# ---- Database & Setup ----
+# setup.php should be deleted after install (security risk)
+setup.php
+
+# ---- Environment / Config (if you move credentials to .env) ----
+.env
+.env.local
+.env.production
+
+# ---- OS Files ----
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---- IDE / Editor ----
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+nbproject/
+*.swp
+*.swo
+*~
+
+# ---- PHP / Composer ----
+vendor/
+composer.lock
+
+# ---- Logs ----
+*.log
+error_log
+php_errors.log
+
+# ---- Temp / Cache ----
+*.tmp
+*.cache
+/tmp/
